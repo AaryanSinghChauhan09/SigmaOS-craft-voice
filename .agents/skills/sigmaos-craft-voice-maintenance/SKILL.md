@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-voice-maintenance
-description: Maintain SigmaOS-craft-voice (system): Craft voice synthesis and narration studio for SigmaOS
+description: "Maintain SigmaOS-craft-voice (system): Craft voice synthesis and narration studio for SigmaOS"
 ---
 
 # SigmaOS-craft-voice Maintenance & Parity Skill
