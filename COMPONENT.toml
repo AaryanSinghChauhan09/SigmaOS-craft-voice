@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-craft-voice"
 version = "0.1.0"
-category = "craft"
+category = "Accessibility"
 description = "Craft voice synthesis and narration studio for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
